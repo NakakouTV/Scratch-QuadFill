@@ -1,14 +1,20 @@
-# Quad Fill v19｜Scratch 四角形描画エンジン
+# Quad Fill｜Scratch 四角形描画エンジン
 
 Scratch 3 のペンで、4つの座標から凸四角形を塗りつぶします。3Dの直方体なら、画面に投影した1面を1回の呼び出しで描けます。
 
-**[デモをダウンロード（.sb3）](https://github.com/NakakouTV/Scratch-QuadFill/raw/refs/heads/main/QuadFill-v19.sb3)**　｜　**[描画スプライトだけをダウンロード（.sprite3）](https://github.com/NakakouTV/Scratch-QuadFill/raw/refs/heads/main/quadFiller.sprite3)**
+**[Scratchでデモを試す](https://scratch.mit.edu/projects/1450671290/)**　｜　[TurboWarpで開く](https://turbowarp.org/1450671290)
+
+**v19は大小混在の250面を中央値18.05 msで描画**（30 fpsの1フレームの約54%）。[Chrome上のScratch VMでの測定条件と結果](docs/benchmark.md)
+
+![四角形の内側から外周へペンを細くしながら描く様子](data/rings.svg)
+
+**[デモをダウンロード（v19・.sb3）](https://github.com/NakakouTV/Scratch-QuadFill/raw/refs/heads/main/QuadFill-v19.sb3)**　｜　**[描画スプライトだけをダウンロード（.sprite3）](https://github.com/NakakouTV/Scratch-QuadFill/raw/refs/heads/main/quadFiller.sprite3)**
 
 [実装とペン軌跡](docs/algorithm.md) · [精度基準 v2](docs/accuracy.md) · [250面の実測と再現手順](docs/benchmark.md)
 
 ## まず試す
 
-[Scratchのエディター](https://scratch.mit.edu/projects/editor/)でデモを読み込み、緑の旗を押します。最初はランダムな四角形を描くモードです。
+[公開デモ](https://scratch.mit.edu/projects/1450671290/)を開き、緑の旗を押します。ダウンロードした場合は、[Scratchのエディター](https://scratch.mit.edu/projects/editor/)の「ファイル」から読み込めます。最初はランダムな四角形を描くモードです。
 
 | 操作 | できること |
 | --- | --- |
@@ -57,3 +63,9 @@ Scratch 3 のペンで、4つの座標から凸四角形を塗りつぶします
 v19の標準テスト（v2）では、開始頂点を4通りに変えて通常形状10,000件と極細・鋭角形状2,000件を確認し、両方の区分で全件合格しました。通常形状で各辺から0.5px以上内側にある未描画画素は0、最大のはみ出しは約1.04pxでした。
 
 これはペンの軌跡から画素中心の被覆を計算した結果です。画面端での移動制限は含みません。すべての形で欠けが出ないことや、実画面での色の均一さを保証するものではありません。
+
+## ライセンス
+
+このリポジトリの配布物は [MITライセンス](LICENSE) です。自分の作品に組み込み、改造・再配布できます。
+
+コードの全部または重要な部分を含む作品を配布するときは、著作権表示と許諾文を残してください。Scratchでは「メモとクレジット」に LICENSE の全文を貼る方法があります。

@@ -1,6 +1,7 @@
 {
   "name": "scratch-quadfill-checks",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "check": "node tools/run.cjs",
     "bench": "node tools/run.cjs --bench"
