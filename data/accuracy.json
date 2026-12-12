@@ -1,0 +1,90 @@
+{
+  "sha256": "293b2248e860809c66c59bac160df379fa8ca2f78e46c5776888df1785c2da62",
+  "chrome": "158.0.8127.108",
+  "result": {
+    "vmBlocks": 2050,
+    "stdPass": true,
+    "stdFail": 0,
+    "stdTotal": 10000,
+    "stdMissPx": 0,
+    "stdOverPx": 0,
+    "stdMaxOver": 1.04,
+    "degPass": true,
+    "degFail": 0,
+    "degTotal": 2000,
+    "degMissPx": 0,
+    "degMaxOver": 1.04,
+    "suiteStats": {
+      "Mixed": {
+        "tier": "Std",
+        "tot": 2000,
+        "fails": 0,
+        "missPx": 0,
+        "overPx": 0,
+        "maxOver": 1.04,
+        "stPerQ": 13.39,
+        "pxPerQ": 10028
+      },
+      "Small": {
+        "tier": "Std",
+        "tot": 2000,
+        "fails": 0,
+        "missPx": 0,
+        "overPx": 0,
+        "maxOver": 1.04,
+        "stPerQ": 8.15,
+        "pxPerQ": 438
+      },
+      "Large": {
+        "tier": "Std",
+        "tot": 2000,
+        "fails": 0,
+        "missPx": 0,
+        "overPx": 0,
+        "maxOver": 1.04,
+        "stPerQ": 15.74,
+        "pxPerQ": 18298
+      },
+      "Tapered": {
+        "tier": "Std",
+        "tot": 2000,
+        "fails": 0,
+        "missPx": 0,
+        "overPx": 0,
+        "maxOver": 1.04,
+        "stPerQ": 11.19,
+        "pxPerQ": 5648
+      },
+      "AxisRect": {
+        "tier": "Std",
+        "tot": 2000,
+        "fails": 0,
+        "missPx": 0,
+        "overPx": 0,
+        "maxOver": 1.04,
+        "stPerQ": 8.95,
+        "pxPerQ": 9917
+      },
+      "Thin": {
+        "tier": "Degen",
+        "tot": 1000,
+        "fails": 0,
+        "missPx": 0,
+        "overPx": 0,
+        "maxOver": 1.04,
+        "stPerQ": 5,
+        "pxPerQ": 483
+      },
+      "SharpSpike": {
+        "tier": "Degen",
+        "tot": 1000,
+        "fails": 0,
+        "missPx": 0,
+        "overPx": 0,
+        "maxOver": 1.04,
+        "stPerQ": 14.08,
+        "pxPerQ": 2383
+      }
+    }
+  }
+}

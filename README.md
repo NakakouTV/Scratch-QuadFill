@@ -4,6 +4,8 @@ Scratch 3 のペンで、4つの座標から凸四角形を塗りつぶします
 
 **[デモをダウンロード（.sb3）](https://github.com/NakakouTV/Scratch-QuadFill/raw/refs/heads/main/QuadFill-v19.sb3)**　｜　**[描画スプライトだけをダウンロード（.sprite3）](https://github.com/NakakouTV/Scratch-QuadFill/raw/refs/heads/main/quadFiller.sprite3)**
 
+[実装とペン軌跡](docs/algorithm.md) · [精度基準 v2](docs/accuracy.md) · [250面の実測と再現手順](docs/benchmark.md)
+
 ## まず試す
 
 [Scratchのエディター](https://scratch.mit.edu/projects/editor/)でデモを読み込み、緑の旗を押します。最初はランダムな四角形を描くモードです。
